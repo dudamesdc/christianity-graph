@@ -1,0 +1,328 @@
+
+Flavius Josephus, The Wars of the Jews
+William Whiston, A.M., Ed.
+
+("Agamemnon", "Hom. Od. 9.1", "denarius")
+
+All Search Options [view abbreviations]
+Home
+Collections/Texts
+Perseus Catalog
+Research
+Grants
+Open Source
+About
+Help
+
+Hide browse bar Your current position in the text is marked in blue. Click anywhere in the line to jump to another position:
+book:
+section:
+This text is part of:
+
+    Greek and Roman Materials
+
+Search the Perseus Catalog for:
+
+    Editions/Translations
+    Author Group
+
+View text chunked by:
+
+    book : section
+    book : whiston chapter : whiston section
+
+Table of Contents:
+V Book I
+section 1
+section 4
+section 7
+section 9
+section 13
+section 17
+section 19
+section 21
+section 23
+section 25
+section 27
+section 30
+section 31
+section 34
+section 36
+section 38
+section 41
+section 47
+section 48
+section 50
+section 54
+section 57
+section 61
+section 62
+section 64
+section 67
+section 70
+section 72
+section 75
+section 77
+section 78
+section 81
+section 85
+section 86
+section 88
+section 90
+section 93
+section 96
+section 99
+section 103
+section 107
+section 110
+section 113
+section 117
+section 120
+section 123
+section 128
+section 131
+section 133
+section 138
+section 141
+section 142
+section 145
+section 148
+section 150
+section 152
+section 155
+section 159
+section 160
+section 162
+section 164
+section 167
+section 171
+section 175
+section 179
+section 180
+section 183
+section 185
+section 187
+section 190
+section 193
+section 195
+section 197
+section 199
+section 201
+section 204
+section 208
+section 210
+section 212
+section 214
+section 216
+section 218
+section 220
+section 223
+section 225
+section 227
+section 229
+section 231
+section 233
+section 236
+section 238
+section 240
+section 242
+section 243
+section 245
+section 246
+section 248
+section 250
+section 253
+section 256
+section 259
+section 261
+section 263
+section 265
+section 268
+section 271
+section 273
+section 274
+section 277
+section 280
+section 282
+section 286
+section 288
+section 290
+section 293
+section 295
+section 297
+section 303
+section 304
+section 307
+section 309
+section 314
+section 317
+section 320
+section 323
+section 325
+section 328
+section 331
+section 333
+section 335
+section 340
+section 342
+section 345
+section 347
+section 349
+section 354
+section 358
+section 361
+section 364
+section 366
+section 369
+section 373
+section 380
+section 383
+section 386
+section 391
+section 393
+section 398
+section 401
+section 403
+section 404
+section 407
+section 408
+section 411
+section 413
+section 415
+section 417
+section 419
+section 422
+section 426
+section 429
+section 431
+section 435
+section 438
+section 441
+section 443
+section 445
+section 449
+section 452
+section 455
+section 457
+section 467
+section 473
+section 478
+section 481
+section 483
+section 485
+section 488
+section 492
+section 498
+section 502
+section 504
+section 506
+section 508
+section 511
+section 513
+section 516
+section 526
+section 530
+section 532
+section 534
+section 538
+section 540
+section 544
+section 547
+section 550
+section 552
+section 556
+section 559
+section 561
+section 564
+section 566
+section 567
+section 571
+section 574
+section 578
+section 582
+section 584
+section 586
+section 590
+section 592
+section 595
+section 598
+section 601
+section 604
+section 608
+section 614
+section 617
+section 620
+section 622
+section 629
+section 637
+section 639
+section 641
+section 644
+section 647
+section 648
+section 651
+section 654
+section 656
+section 659
+section 661
+section 665
+section 670
+> Book II
+> Book III
+> Book IV
+> Book V
+> Book VI
+> Book VII
+view as XML
+next
+1 WHEREAS the war which the Jews made with the Romans hath been the greatest of all those, not only that have been in our times, but, in a manner, of those that ever were heard of; both of those wherein cities have fought against cities, or nations against nations; while some men who were not concerned in the affairs themselves have gotten together vain and contradictory stories by hearsay, and have written them down after a sophistical manner; and while those that were there present have given false accounts of things, and this either out of a humor of flattery to the Romans, or of hatred towards the Jews; and while their writings contain sometimes accusations, and sometimes encomiums, but no where the accurate truth of the facts; I have proposed to myself, for the sake of such as live under the government of the Romans, to translate those books into the Greek tongue, which I formerly composed in the language of our country, and sent to the Upper Barbarians; 2 Joseph, the son of Matthias, by birth a Hebrew, a priest also, and one who at first fought against the Romans myself, and was forced to be present at what was done afterwards, [am the author of this work].
+
+1 I have already observed more than once, that this History of the Jewish War was Josephus's first work, and published about A.D. 75, when he was but thirty-eight years of age; and that when he wrote it, he was not thoroughly acquainted with several circumstances of history from the days of Antiochus Epiphanes, with which it begins, till near his own times, contained in the first and former part of the second book, and so committed many involuntary errors therein. That he published his Antiquities eighteen years afterward, in the thirteenth year of Domitian, A.D. 93, when he was much more completely acquainted with those ancient times, and after he had perused those most authentic histories, the First Book of Maccabees, and the Chronicles of the Priesthood of John Hyrcanus, etc. That accordingly he then reviewed those parts of this work, and gave the public a more faithful, complete, and accurate account of the facts therein related; and honestly corrected the errors he bad before run into.
+
+2 Who these Upper Barbarians, remote from the sea, were, Josephus himself will inform us, sect. 2, viz. the Parthians and Babylonians, and remotest Arabians [of the Jews among them]; besides the Jews beyond Euphrates, and the Adiabeni, or Assyrians. Whence we also learn that these Parthians, Babylonians, the remotest Arabians, [or at least the Jews among them,] as also the Jews beyond Euphrates, and the Adiabeni, or Assyrians, understood Josephus's Hebrew, or rather Chaldaic, books of The Jewish War, before they were put into the Greek language.
+Flavius Josephus. The Works of Flavius Josephus. Translated by. William Whiston, A.M. Auburn and Buffalo. John E. Beardsley. 1895.
+
+Tufts University provided support for entering this text.
+view as XML
+next
+
+Creative Commons License
+This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 United States License.
+
+An XML version of this text is available for download, with the additional restriction that you offer Perseus any modifications you make. Perseus provides credit for all accepted changes, storing new additions in a versioning system.
+load
+focus
+Greek (B. Niese, 1895)
+hide
+Places (automatically extracted)
+
+View a map of the most frequently mentioned places in this document.
+Sort places alphabetically, as they appear on the page, by frequency
+Click on a place to search for it in this document.
+Euphrates (2)
+
+Download Pleiades ancient places geospacial dataset for this text.
+hide
+Dates (automatically extracted)
+Sort dates alphabetically, as they appear on the page, by frequency
+Click on a date to search for it in this document.
+93 AD (1)
+75 AD (1)
+hide
+Search
+
+Searching in English. More search options
+Limit Search to:
+ The Wars of the Jews (this document)
+hide
+Stable Identifiers
+Citation URI: http://data.perseus.org/citations/urn:cts:greekLit:tlg0526.tlg004.perseus-eng1:1.1
+Text URI: http://data.perseus.org/texts/urn:cts:greekLit:tlg0526.tlg004.perseus-eng1
+Work URI: http://data.perseus.org/texts/urn:cts:greekLit:tlg0526.tlg004
+Catalog Record URI: http://data.perseus.org/catalog/urn:cts:greekLit:tlg0526.tlg004.perseus-eng1
+hide
+Display Preferences
+Greek Display: 	
+Arabic Display: 	
+View by Default: 	
+Browse Bar: 	
