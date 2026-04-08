@@ -1,0 +1,4667 @@
+[
+    {
+        "source": "NODE_DOC:Ignatius_of_Antioch",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Ignatius_of_Antioch",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Ignatius_of_Antioch",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Truth",
+        "target": "NODE_DOC:Gospel_of_Truth",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Truth",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Truth",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Naassene_Fragments",
+        "target": "NODE_DOC:Naassene_Fragment",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Naassene_Fragments",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Naassene_Fragments",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Ptolemy",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Ptolemy",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Ptolemy",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Apollonius",
+        "target": "NODE_EVENTO:Martirio",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Apollonius",
+        "target": "NODE_DOC:Revelation",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Apollonius",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Apollonius",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Apollonius",
+        "target": "NODE_DOC:Tertullian",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Matthew",
+        "target": "NODE_PESSOA:Poncio_Pilatos",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Matthew",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Matthew",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Matthew",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Matthew",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Matthew",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Matthew",
+        "target": "NODE_PESSOA:Joao_Batista",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Matthew",
+        "target": "NODE_PESSOA:Maria_Madalena",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Matthew",
+        "target": "NODE_PESSOA:Judas_Iscariotes",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Minucius_Felix",
+        "target": "NODE_DOC:Flavius_Josephus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Minucius_Felix",
+        "target": "NODE_DOC:Romans",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Minucius_Felix",
+        "target": "NODE_DOC:Fronto",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Minucius_Felix",
+        "target": "NODE_DOC:Caius",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Minucius_Felix",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Papias",
+        "target": "NODE_DOC:Methodius",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Papias",
+        "target": "NODE_DOC:Pantaenus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Papias",
+        "target": "NODE_DOC:Revelation",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Papias",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Papias",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Papias",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Papias",
+        "target": "NODE_PESSOA:Maria_Madalena",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Papias",
+        "target": "NODE_DOC:Papias",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Isidore",
+        "target": "NODE_DOC:Clement_of_Alexandria",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Isidore",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Isidore",
+        "target": "NODE_DOC:Isidore",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Isidore",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Isidore",
+        "target": "NODE_DOC:Valentinus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Isidore",
+        "target": "NODE_DOC:Basilides",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Excerpt_from_the_Perfect_Discourse",
+        "target": "NODE_DOC:Zostrianos",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Excerpt_from_the_Perfect_Discourse",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Galen",
+        "target": "NODE_DOC:Galen",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Galen",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Tripartite_Tractate",
+        "target": "NODE_DOC:Tripartite_Tractate",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Tripartite_Tractate",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Tripartite_Tractate",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Tripartite_Tractate",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Pantaenus",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Pantaenus",
+        "target": "NODE_DOC:Pantaenus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Pantaenus",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:2nd_Apocalypse_of_James",
+        "target": "NODE_PESSOA:Tiago_o_Justo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:2nd_Apocalypse_of_James",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Jude",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Jude",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:2_Corinthians",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:2_Corinthians",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:2_Corinthians",
+        "target": "NODE_DOC:2_Corinthians",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:2_Corinthians",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:2_Corinthians",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:2_Corinthians",
+        "target": "NODE_DOC:Titus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Passion_Narrative",
+        "target": "NODE_PESSOA:Poncio_Pilatos",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Passion_Narrative",
+        "target": "NODE_DOC:Testaments_of_the_Twelve_Patriarchs",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Passion_Narrative",
+        "target": "NODE_DOC:Passion_Narrative",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Passion_Narrative",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Passion_Narrative",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Passion_Narrative",
+        "target": "NODE_DOC:Gospel_of_Mark",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Passion_Narrative",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Epiphanes_On_Righteousness",
+        "target": "NODE_DOC:Clement_of_Alexandria",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Epiphanes_On_Righteousness",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Galatians",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Galatians",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Galatians",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Galatians",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Galatians",
+        "target": "NODE_DOC:Galatians",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Galatians",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Galatians",
+        "target": "NODE_DOC:Titus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Testimony_of_Truth",
+        "target": "NODE_DOC:Romans",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Testimony_of_Truth",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Testimony_of_Truth",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Testimony_of_Truth",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Testimony_of_Truth",
+        "target": "NODE_DOC:Isidore",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Testimony_of_Truth",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Testimony_of_Truth",
+        "target": "NODE_DOC:Valentinus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Testimony_of_Truth",
+        "target": "NODE_DOC:Testimony_of_Truth",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Testimony_of_Truth",
+        "target": "NODE_DOC:Basilides",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Hypsiphrone",
+        "target": "NODE_DOC:Hypsiphrone",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Hypsiphrone",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Lost_Sayings_Gospel_Q",
+        "target": "NODE_DOC:Lost_Sayings_Gospel_Q",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Lost_Sayings_Gospel_Q",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Lost_Sayings_Gospel_Q",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Didache",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Didache",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Didache",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Didache",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Epistle_of_Mathetes_to_Diognetus",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Epistle_of_Mathetes_to_Diognetus",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Allogenes,_the_Stranger",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:1st_Apocalypse_of_James",
+        "target": "NODE_PESSOA:Tiago_o_Justo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:1st_Apocalypse_of_James",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Secret_Book_of_James",
+        "target": "NODE_DOC:Secret_Book_of_James",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Secret_Book_of_James",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Secret_Book_of_James",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Secret_Book_of_James",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Perpetua_and_Felicitas",
+        "target": "NODE_EVENTO:Martirio",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Perpetua_and_Felicitas",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Perpetua_and_Felicitas",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Perpetua_and_Felicitas",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Books_of_Jeu",
+        "target": "NODE_DOC:Books_of_Jeu",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Books_of_Jeu",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Books_of_Jeu",
+        "target": "NODE_DOC:Marsanes",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Books_of_Jeu",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Books_of_Jeu",
+        "target": "NODE_DOC:Pistis_Sophia",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Books_of_Jeu",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Apollonius",
+        "target": "NODE_EVENTO:Martirio",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Apollonius",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Apollonius",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Apollonius",
+        "target": "NODE_DOC:Apollonius",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Apollonius",
+        "target": "NODE_DOC:Tertullian",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Tacitus",
+        "target": "NODE_DOC:Tacitus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Tacitus",
+        "target": "NODE_DOC:Ephesians",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Tacitus",
+        "target": "NODE_PESSOA:Imperador_Nero",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Tacitus",
+        "target": "NODE_DOC:Romans",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Tacitus",
+        "target": "NODE_DOC:Celsus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Tacitus",
+        "target": "NODE_DOC:Suetonius",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Tacitus",
+        "target": "NODE_DOC:Callistus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Tacitus",
+        "target": "NODE_DOC:Fronto",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Tacitus",
+        "target": "NODE_DOC:Caius",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Tacitus",
+        "target": "NODE_PESSOA:Imperador_Tiberio",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Tacitus",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Tacitus",
+        "target": "NODE_DOC:Titus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Tacitus",
+        "target": "NODE_DOC:Ptolemy",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Dura-Europos_Gospel_Harmony",
+        "target": "NODE_DOC:Dura_Europos_Gospel_Harmony",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Dura-Europos_Gospel_Harmony",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:1_Timothy",
+        "target": "NODE_PESSOA:Poncio_Pilatos",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:1_Timothy",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:1_Timothy",
+        "target": "NODE_DOC:1_Timothy",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:1_Timothy",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:1_Timothy",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Theophilus_of_Antioch",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Theophilus_of_Antioch",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Theophilus_of_Antioch",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Thomas",
+        "target": "NODE_PESSOA:Poncio_Pilatos",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Thomas",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Thomas",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Thomas",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Thomas",
+        "target": "NODE_DOC:Apocalypse_of_Peter",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Thomas",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Thomas",
+        "target": "NODE_DOC:Acts_of_Thomas",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Thomas",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Thomas",
+        "target": "NODE_PESSOA:Judas_Iscariotes",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:1_Peter",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:1_Peter",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:1_Peter",
+        "target": "NODE_DOC:1_Peter",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:1_Peter",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Thought_of_Norea",
+        "target": "NODE_DOC:Thought_of_Norea",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Thought_of_Norea",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Treatise_on_the_Resurrection",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Treatise_on_the_Resurrection",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Treatise_on_the_Resurrection",
+        "target": "NODE_DOC:Treatise_on_the_Resurrection",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Treatise_on_the_Resurrection",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Preaching_of_Peter",
+        "target": "NODE_PESSOA:Poncio_Pilatos",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Preaching_of_Peter",
+        "target": "NODE_EVENTO:Martirio",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Preaching_of_Peter",
+        "target": "NODE_PESSOA:Imperador_Nero",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Preaching_of_Peter",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Preaching_of_Peter",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Preaching_of_Peter",
+        "target": "NODE_DOC:Clement_of_Alexandria",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Preaching_of_Peter",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Preaching_of_Peter",
+        "target": "NODE_DOC:Origen",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Preaching_of_Peter",
+        "target": "NODE_DOC:Preaching_of_Peter",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Preaching_of_Peter",
+        "target": "NODE_DOC:Acts_of_Paul",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Preaching_of_Peter",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Preaching_of_Peter",
+        "target": "NODE_DOC:Heracleon",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Preaching_of_Peter",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Caius",
+        "target": "NODE_DOC:Ephesians",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Caius",
+        "target": "NODE_DOC:Romans",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Caius",
+        "target": "NODE_DOC:Philippians",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Caius",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Caius",
+        "target": "NODE_DOC:Galen",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Caius",
+        "target": "NODE_DOC:Philemon",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Caius",
+        "target": "NODE_DOC:Marcion",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Caius",
+        "target": "NODE_DOC:Epistle_of_Jude",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Caius",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Caius",
+        "target": "NODE_DOC:Valentinus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Caius",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Caius",
+        "target": "NODE_DOC:Galatians",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Caius",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Caius",
+        "target": "NODE_DOC:Apollonius",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Caius",
+        "target": "NODE_DOC:Colossians",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Caius",
+        "target": "NODE_DOC:Titus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Caius",
+        "target": "NODE_DOC:Basilides",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Apology_of_Aristides",
+        "target": "NODE_DOC:Titus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Apology_of_Aristides",
+        "target": "NODE_DOC:Justin_Martyr",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Apology_of_Aristides",
+        "target": "NODE_DOC:Apology_of_Aristides",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Apology_of_Aristides",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_the_Apostles",
+        "target": "NODE_PESSOA:Poncio_Pilatos",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_the_Apostles",
+        "target": "NODE_DOC:Ephesians",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_the_Apostles",
+        "target": "NODE_DOC:Romans",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_the_Apostles",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_the_Apostles",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_the_Apostles",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_the_Apostles",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_the_Apostles",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_the_Apostles",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_the_Apostles",
+        "target": "NODE_DOC:Titus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Ephesians",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Ephesians",
+        "target": "NODE_DOC:Ephesians",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Ephesians",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Ephesians",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Colossians",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Colossians",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Colossians",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Colossians",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Oxyrhynchus_840_Gospel",
+        "target": "NODE_DOC:Oxyrhynchus_840_Gospel",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Oxyrhynchus_840_Gospel",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Oxyrhynchus_840_Gospel",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Oxyrhynchus_840_Gospel",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Testaments_of_the_Twelve_Patriarchs",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Testaments_of_the_Twelve_Patriarchs",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Testaments_of_the_Twelve_Patriarchs",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Clement_of_Alexandria",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Clement_of_Alexandria",
+        "target": "NODE_DOC:Clement_of_Alexandria",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Clement_of_Alexandria",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Octavius_of_Minucius_Felix",
+        "target": "NODE_DOC:Flavius_Josephus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Octavius_of_Minucius_Felix",
+        "target": "NODE_DOC:Romans",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Octavius_of_Minucius_Felix",
+        "target": "NODE_DOC:Fronto",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Octavius_of_Minucius_Felix",
+        "target": "NODE_DOC:Caius",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Octavius_of_Minucius_Felix",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:2_Timothy",
+        "target": "NODE_DOC:2_Timothy",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:2_Timothy",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:2_Timothy",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:2_Timothy",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:2_Timothy",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:2_Timothy",
+        "target": "NODE_DOC:Titus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:1_Thessalonians",
+        "target": "NODE_DOC:1_Thessalonians",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:1_Thessalonians",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:1_Thessalonians",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:1_Thessalonians",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Melchizedek",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Melchizedek",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Melchizedek",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Melchizedek",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Melchizedek",
+        "target": "NODE_DOC:Melchizedek",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Letter_to_the_Hebrews",
+        "target": "NODE_DOC:Melchizedek",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Letter_to_the_Hebrews",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Letter_to_the_Hebrews",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Sophia_of_Jesus_Christ",
+        "target": "NODE_DOC:Sophia_of_Jesus_Christ",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Sophia_of_Jesus_Christ",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Sophia_of_Jesus_Christ",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Sophia_of_Jesus_Christ",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Muratorian_Canon",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Muratorian_Canon",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Trimorphic_Protennoia",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Trimorphic_Protennoia",
+        "target": "NODE_DOC:Trimorphic_Protennoia",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Trimorphic_Protennoia",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Trimorphic_Protennoia",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Lucian_of_Samosata",
+        "target": "NODE_DOC:Ephesians",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Lucian_of_Samosata",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Lucian_of_Samosata",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Lucian_of_Samosata",
+        "target": "NODE_DOC:Galen",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Lucian_of_Samosata",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Lucian_of_Samosata",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Lucian_of_Samosata",
+        "target": "NODE_DOC:Philostratus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Mara_Bar_Serapion",
+        "target": "NODE_DOC:Romans",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Mara_Bar_Serapion",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Mara_Bar_Serapion",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_the_Egyptians",
+        "target": "NODE_DOC:Origen",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_the_Egyptians",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_the_Egyptians",
+        "target": "NODE_DOC:Clement_of_Alexandria",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_the_Egyptians",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:John",
+        "target": "NODE_PESSOA:Poncio_Pilatos",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:John",
+        "target": "NODE_DOC:Romans",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:John",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:John",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:John",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:John",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:John",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:John",
+        "target": "NODE_PESSOA:Maria_Madalena",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:John",
+        "target": "NODE_PESSOA:Judas_Iscariotes",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Epistle_of_James",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Epistle_of_James",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Naassene_Fragment",
+        "target": "NODE_DOC:Naassene_Fragment",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Naassene_Fragment",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Naassene_Fragment",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_the_Ebionites",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_the_Ebionites",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_the_Ebionites",
+        "target": "NODE_DOC:Origen",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_the_Ebionites",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_the_Ebionites",
+        "target": "NODE_DOC:Gospel_of_the_Ebionites",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Secret_James",
+        "target": "NODE_DOC:Secret_Book_of_James",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Secret_James",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Secret_James",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Secret_James",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts",
+        "target": "NODE_PESSOA:Poncio_Pilatos",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts",
+        "target": "NODE_DOC:Ephesians",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Acts",
+        "target": "NODE_DOC:Romans",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Acts",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts",
+        "target": "NODE_DOC:Titus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Authoritative_Teaching",
+        "target": "NODE_DOC:Authoritative_Teaching",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Authoritative_Teaching",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Hegesippus",
+        "target": "NODE_EVENTO:Martirio",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Hegesippus",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Hegesippus",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Hegesippus",
+        "target": "NODE_DOC:Hegesippus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Hegesippus",
+        "target": "NODE_PESSOA:Tiago_o_Justo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Hegesippus",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Hegesippus",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Infancy_Gospel_of_Thomas",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Infancy_Gospel_of_Thomas",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Egerton_Gospel",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Egerton_Gospel",
+        "target": "NODE_DOC:Egerton_Gospel",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Egerton_Gospel",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:1_Clement",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:1_Clement",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:1_Clement",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:1_Clement",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:2_John",
+        "target": "NODE_DOC:2_John",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:2_John",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:2_John",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Apocryphon_of_John",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Apocryphon_of_John",
+        "target": "NODE_DOC:Apocryphon_of_John",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Apocryphon_of_John",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Irenaeus_of_Lyons",
+        "target": "NODE_PESSOA:Poncio_Pilatos",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Irenaeus_of_Lyons",
+        "target": "NODE_DOC:Basilides",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Irenaeus_of_Lyons",
+        "target": "NODE_EVENTO:Martirio",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Irenaeus_of_Lyons",
+        "target": "NODE_DOC:Gospel_of_Judas",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Irenaeus_of_Lyons",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Irenaeus_of_Lyons",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Irenaeus_of_Lyons",
+        "target": "NODE_DOC:Marcion",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Irenaeus_of_Lyons",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Irenaeus_of_Lyons",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Irenaeus_of_Lyons",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Irenaeus_of_Lyons",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Irenaeus_of_Lyons",
+        "target": "NODE_PESSOA:Imperador_Tiberio",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Irenaeus_of_Lyons",
+        "target": "NODE_DOC:Valentinus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Irenaeus_of_Lyons",
+        "target": "NODE_DOC:Ptolemy",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:2_Clement",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:2_Clement",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:2_Clement",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:2_Clement",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Teachings_of_Silvanus",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Teachings_of_Silvanus",
+        "target": "NODE_DOC:Teachings_of_Silvanus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Teachings_of_Silvanus",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Teachings_of_Silvanus",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Paul",
+        "target": "NODE_DOC:Ephesians",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Paul",
+        "target": "NODE_PESSOA:Imperador_Nero",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Paul",
+        "target": "NODE_DOC:Romans",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Paul",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Paul",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Paul",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Paul",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Paul",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Paul",
+        "target": "NODE_DOC:Acts_of_Paul",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Paul",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Paul",
+        "target": "NODE_DOC:Titus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Paul",
+        "target": "NODE_DOC:Tertullian",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Discourse_on_the_Eighth_and_Ninth",
+        "target": "NODE_DOC:Discourse_on_the_Eighth_and_Ninth",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Discourse_on_the_Eighth_and_Ninth",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Prayer_of_Thanksgiving",
+        "target": "NODE_DOC:Prayer_of_Thanksgiving",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Prayer_of_Thanksgiving",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Fayyum_Fragment",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Fayyum_Fragment",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Fayyum_Fragment",
+        "target": "NODE_DOC:Fayyum_Fragment",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Fayyum_Fragment",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Fayyum_Fragment",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Philippians",
+        "target": "NODE_DOC:Philippians",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Philippians",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Philippians",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Philippians",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Philippians",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Julius_Cassianus",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Julius_Cassianus",
+        "target": "NODE_DOC:Julius_Cassianus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Julius_Cassianus",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Julius_Cassianus",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Infancy_Gospel_of_James",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Infancy_Gospel_of_James",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Quadratus_of_Athens",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Quadratus_of_Athens",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:3_John",
+        "target": "NODE_DOC:3_John",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:3_John",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:3_John",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Justin_Martyr",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Justin_Martyr",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Sayings_Gospel_Q",
+        "target": "NODE_DOC:Lost_Sayings_Gospel_Q",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Sayings_Gospel_Q",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Sayings_Gospel_Q",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Rhodon",
+        "target": "NODE_DOC:Marcion",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Rhodon",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Rhodon",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Rhodon",
+        "target": "NODE_DOC:Apelles",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Rhodon",
+        "target": "NODE_DOC:Rhodon",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Secret_Mark",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Secret_Mark",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Signs_Gospel",
+        "target": "NODE_PESSOA:Poncio_Pilatos",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Signs_Gospel",
+        "target": "NODE_DOC:Romans",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Signs_Gospel",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Signs_Gospel",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Signs_Gospel",
+        "target": "NODE_DOC:Gospel_of_John",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Signs_Gospel",
+        "target": "NODE_DOC:Signs_Gospel",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Signs_Gospel",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Signs_Gospel",
+        "target": "NODE_PESSOA:Maria_Madalena",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Sentences_of_Sextus",
+        "target": "NODE_DOC:Sentences_of_Sextus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Sentences_of_Sextus",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Ascension_of_Isaiah",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Ascension_of_Isaiah",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Ascension_of_Isaiah",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Ascension_of_Isaiah",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Peter",
+        "target": "NODE_DOC:Acts_of_John",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Peter",
+        "target": "NODE_EVENTO:Martirio",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Peter",
+        "target": "NODE_PESSOA:Imperador_Nero",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Peter",
+        "target": "NODE_DOC:Romans",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Peter",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Peter",
+        "target": "NODE_DOC:Act_of_Peter",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Peter",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Peter",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Peter",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Peter",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Peter",
+        "target": "NODE_DOC:Acts_of_Paul",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Peter",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Peter",
+        "target": "NODE_DOC:Titus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Fronto",
+        "target": "NODE_DOC:Flavius_Josephus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Fronto",
+        "target": "NODE_DOC:Romans",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Fronto",
+        "target": "NODE_DOC:Fronto",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Fronto",
+        "target": "NODE_DOC:Caius",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Fronto",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Three_Steles_of_Seth",
+        "target": "NODE_DOC:Three_Steles_of_Seth",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Three_Steles_of_Seth",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Romans",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Romans",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Romans",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Romans",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Romans",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Romans",
+        "target": "NODE_DOC:Apelles",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Pilate",
+        "target": "NODE_PESSOA:Poncio_Pilatos",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Pilate",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Pilate",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Pilate",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Luke",
+        "target": "NODE_PESSOA:Poncio_Pilatos",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Luke",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Luke",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Luke",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Luke",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Luke",
+        "target": "NODE_PESSOA:Imperador_Tiberio",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Luke",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Luke",
+        "target": "NODE_PESSOA:Joao_Batista",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Luke",
+        "target": "NODE_PESSOA:Judas_Iscariotes",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Matthew",
+        "target": "NODE_PESSOA:Poncio_Pilatos",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Matthew",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Matthew",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Matthew",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Matthew",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Matthew",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Matthew",
+        "target": "NODE_PESSOA:Joao_Batista",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Matthew",
+        "target": "NODE_PESSOA:Maria_Madalena",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Matthew",
+        "target": "NODE_PESSOA:Judas_Iscariotes",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:The_Twelve_Patriarchs",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:The_Twelve_Patriarchs",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:The_Twelve_Patriarchs",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Tertullian",
+        "target": "NODE_DOC:Tacitus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Tertullian",
+        "target": "NODE_DOC:Marcus_Aurelius",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Tertullian",
+        "target": "NODE_PESSOA:Poncio_Pilatos",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Tertullian",
+        "target": "NODE_PESSOA:Imperador_Nero",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Tertullian",
+        "target": "NODE_DOC:Romans",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Tertullian",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Tertullian",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Tertullian",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Tertullian",
+        "target": "NODE_PESSOA:Imperador_Tiberio",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Tertullian",
+        "target": "NODE_DOC:Ptolemy",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_the_Hebrews",
+        "target": "NODE_DOC:Gospel_of_the_Hebrews",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_the_Hebrews",
+        "target": "NODE_DOC:Ephesians",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_the_Hebrews",
+        "target": "NODE_DOC:Gospel_of_Thomas",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_the_Hebrews",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_the_Hebrews",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_the_Hebrews",
+        "target": "NODE_DOC:Clement_of_Alexandria",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_the_Hebrews",
+        "target": "NODE_DOC:Gospel_of_the_Nazoreans",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_the_Hebrews",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_the_Hebrews",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_the_Hebrews",
+        "target": "NODE_DOC:Origen",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_the_Hebrews",
+        "target": "NODE_DOC:Hegesippus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_the_Hebrews",
+        "target": "NODE_DOC:Epistle_of_Barnabas",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_the_Hebrews",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_the_Hebrews",
+        "target": "NODE_PESSOA:Tiago_o_Justo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_the_Hebrews",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_the_Hebrews",
+        "target": "NODE_DOC:Gospel_of_the_Ebionites",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_the_Hebrews",
+        "target": "NODE_DOC:Papias",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Coptic_Apocalypse_of_Peter",
+        "target": "NODE_DOC:Coptic_Apocalypse_of_Peter",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Coptic_Apocalypse_of_Peter",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Coptic_Apocalypse_of_Peter",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Coptic_Apocalypse_of_Peter",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Hypostasis_of_the_Archons",
+        "target": "NODE_DOC:Hypostasis_of_the_Archons",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Hypostasis_of_the_Archons",
+        "target": "NODE_DOC:Pistis_Sophia",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Hypostasis_of_the_Archons",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_the_Nazoreans",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_the_Nazoreans",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_the_Nazoreans",
+        "target": "NODE_DOC:Origen",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_the_Nazoreans",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_the_Nazoreans",
+        "target": "NODE_PESSOA:Joao_Batista",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Athenagoras_of_Athens",
+        "target": "NODE_DOC:Marcus_Aurelius",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Athenagoras_of_Athens",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Athenagoras_of_Athens",
+        "target": "NODE_DOC:Ephesians",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_John",
+        "target": "NODE_PESSOA:Poncio_Pilatos",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_John",
+        "target": "NODE_DOC:Romans",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_John",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_John",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_John",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_John",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_John",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_John",
+        "target": "NODE_PESSOA:Maria_Madalena",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_John",
+        "target": "NODE_PESSOA:Judas_Iscariotes",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Theophilus_of_Caesarea",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Theophilus_of_Caesarea",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Inscription_of_Abercius",
+        "target": "NODE_DOC:Romans",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Inscription_of_Abercius",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Inscription_of_Abercius",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Inscription_of_Abercius",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Paraphrase_of_Shem",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Paraphrase_of_Shem",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Inscription_of_Abercias",
+        "target": "NODE_DOC:Romans",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Inscription_of_Abercias",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Inscription_of_Abercias",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Inscription_of_Abercias",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Aristo_of_Pella",
+        "target": "NODE_DOC:Celsus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Aristo_of_Pella",
+        "target": "NODE_DOC:Clement_of_Alexandria",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Aristo_of_Pella",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Aristo_of_Pella",
+        "target": "NODE_DOC:Aristo_of_Pella",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Aristo_of_Pella",
+        "target": "NODE_DOC:Origen",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Aristo_of_Pella",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Aristo_of_Pella",
+        "target": "NODE_DOC:Cyprian",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Aristo_of_Pella",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Aristo_of_Pella",
+        "target": "NODE_DOC:Tertullian",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Traditions_of_Matthias",
+        "target": "NODE_DOC:Pliny_the_Younger",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Traditions_of_Matthias",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Apocalypse_of_Adam",
+        "target": "NODE_DOC:Apocalypse_of_Adam",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Apocalypse_of_Adam",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Apocalypse_of_Adam",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Prayer_of_the_Apostle_Paul",
+        "target": "NODE_DOC:Prayer_of_the_Apostle_Paul",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Prayer_of_the_Apostle_Paul",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Prayer_of_the_Apostle_Paul",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:First_Clement",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:First_Clement",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:First_Clement",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:First_Clement",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_John",
+        "target": "NODE_DOC:Ephesians",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_John",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_John",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_John",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_John",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_John",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_John",
+        "target": "NODE_DOC:Tertullian",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Mark",
+        "target": "NODE_PESSOA:Poncio_Pilatos",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Mark",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Mark",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Mark",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Mark",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Mark",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Mark",
+        "target": "NODE_PESSOA:Maria_Madalena",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Mark",
+        "target": "NODE_PESSOA:Judas_Iscariotes",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Coptic_Apocalypse_of_Paul",
+        "target": "NODE_DOC:Coptic_Apocalypse_of_Paul",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Coptic_Apocalypse_of_Paul",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Coptic_Apocalypse_of_Paul",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Marcus_Aurelius",
+        "target": "NODE_DOC:Marcus_Aurelius",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Marcus_Aurelius",
+        "target": "NODE_DOC:Ephesians",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Marcus_Aurelius",
+        "target": "NODE_PESSOA:Imperador_Nero",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Marcus_Aurelius",
+        "target": "NODE_DOC:Romans",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Marcus_Aurelius",
+        "target": "NODE_DOC:Fronto",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Marcus_Aurelius",
+        "target": "NODE_DOC:Caius",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Marcus_Aurelius",
+        "target": "NODE_PESSOA:Imperador_Tiberio",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Marcus_Aurelius",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Marcus_Aurelius",
+        "target": "NODE_DOC:Apollonius",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Mara_bar_Serapion",
+        "target": "NODE_DOC:Romans",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Mara_bar_Serapion",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Mara_bar_Serapion",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Epistle_of_Barnabas",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Epistle_of_Barnabas",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Epistle_of_Barnabas",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Epistle_of_Barnabas",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:James",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:James",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Letter_of_Peter_to_Philip",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Letter_of_Peter_to_Philip",
+        "target": "NODE_DOC:Letter_of_Peter_to_Philip",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Letter_of_Peter_to_Philip",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Letter_of_Peter_to_Philip",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Letter_of_Peter_to_Philip",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Zostrianos",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Zostrianos",
+        "target": "NODE_DOC:Zostrianos",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Zostrianos",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Philip",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Philip",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Philip",
+        "target": "NODE_DOC:Gospel_of_Philip",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Philip",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Philip",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Philip",
+        "target": "NODE_PESSOA:Maria_Madalena",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Marcion",
+        "target": "NODE_DOC:Marcion",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Marcion",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Marcion",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Marcion",
+        "target": "NODE_PESSOA:Imperador_Tiberio",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Marcion",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Marcion",
+        "target": "NODE_PESSOA:Joao_Batista",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Didascalia",
+        "target": "NODE_PESSOA:Poncio_Pilatos",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Didascalia",
+        "target": "NODE_EVENTO:Martirio",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Didascalia",
+        "target": "NODE_DOC:Romans",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Didascalia",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Didascalia",
+        "target": "NODE_DOC:Gospel_of_Matthew",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Didascalia",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Didascalia",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Didascalia",
+        "target": "NODE_DOC:Didascalia",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Didascalia",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Didascalia",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Didascalia",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Didascalia",
+        "target": "NODE_PESSOA:Maria_Madalena",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Andrew",
+        "target": "NODE_DOC:Acts_of_John",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Andrew",
+        "target": "NODE_EVENTO:Martirio",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Andrew",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Andrew",
+        "target": "NODE_DOC:Acts_of_Andrew",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Andrew",
+        "target": "NODE_DOC:Callistus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Andrew",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Andrew",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Andrew",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Andrew",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Andrew",
+        "target": "NODE_DOC:Acts_of_the_Apostles",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Andrew",
+        "target": "NODE_DOC:Titus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Odes_of_Solomon",
+        "target": "NODE_DOC:Odes_of_Solomon",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Odes_of_Solomon",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Odes_of_Solomon",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Shepherd_of_Hermas",
+        "target": "NODE_DOC:Shepherd_of_Hermas",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Shepherd_of_Hermas",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Shepherd_of_Hermas",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Shepherd_of_Hermas",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Letter_from_Vienna_and_Lyons",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Letter_from_Vienna_and_Lyons",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Letter_from_Vienna_and_Lyons",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Letter_from_Vienna_and_Lyons",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Epistula_Apostolorum",
+        "target": "NODE_PESSOA:Poncio_Pilatos",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Epistula_Apostolorum",
+        "target": "NODE_DOC:Commodian",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Epistula_Apostolorum",
+        "target": "NODE_DOC:Gospel_of_Thomas",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Epistula_Apostolorum",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Epistula_Apostolorum",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Epistula_Apostolorum",
+        "target": "NODE_DOC:Clement_of_Alexandria",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Epistula_Apostolorum",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Epistula_Apostolorum",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Epistula_Apostolorum",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Epistula_Apostolorum",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Epistula_Apostolorum",
+        "target": "NODE_PESSOA:Maria_Madalena",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Mark",
+        "target": "NODE_PESSOA:Poncio_Pilatos",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Mark",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Mark",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Mark",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Mark",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Mark",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Mark",
+        "target": "NODE_PESSOA:Maria_Madalena",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Mark",
+        "target": "NODE_PESSOA:Judas_Iscariotes",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Anonymous_Anti-Montanist",
+        "target": "NODE_DOC:Marcus_Aurelius",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Anonymous_Anti-Montanist",
+        "target": "NODE_EVENTO:Martirio",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Anonymous_Anti-Montanist",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Anonymous_Anti-Montanist",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Anonymous_Anti-Montanist",
+        "target": "NODE_DOC:Celsus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Anonymous_Anti-Montanist",
+        "target": "NODE_DOC:Marcion",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Anonymous_Anti-Montanist",
+        "target": "NODE_DOC:Clement_of_Alexandria",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Anonymous_Anti-Montanist",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Anonymous_Anti-Montanist",
+        "target": "NODE_DOC:Novatian",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Anonymous_Anti-Montanist",
+        "target": "NODE_DOC:Origen",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Anonymous_Anti-Montanist",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Anonymous_Anti-Montanist",
+        "target": "NODE_DOC:Apollonius",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Anonymous_Anti-Montanist",
+        "target": "NODE_DOC:Tertullian",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Anonymous_Anti-Montanist",
+        "target": "NODE_DOC:Muratorian_Canon",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Discourse_on_the_Eighth_and_the_Ninth",
+        "target": "NODE_DOC:Discourse_on_the_Eighth_and_Ninth",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Discourse_on_the_Eighth_and_the_Ninth",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:1_Corinthians",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:1_Corinthians",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:1_Corinthians",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:1_Corinthians",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:1_Corinthians",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:1_Corinthians",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Oxyrhynchus_1224",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Oxyrhynchus_1224",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Oxyrhynchus_1224",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Philostratus",
+        "target": "NODE_DOC:Ephesians",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Philostratus",
+        "target": "NODE_PESSOA:Imperador_Nero",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Philostratus",
+        "target": "NODE_DOC:Celsus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Philostratus",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Philostratus",
+        "target": "NODE_DOC:Titus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Philostratus",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Philostratus",
+        "target": "NODE_DOC:Origen",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Philostratus",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Philostratus",
+        "target": "NODE_DOC:Apollonius",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Philostratus",
+        "target": "NODE_DOC:Philostratus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Basilides",
+        "target": "NODE_EVENTO:Martirio",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Basilides",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Basilides",
+        "target": "NODE_DOC:Clement_of_Alexandria",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Basilides",
+        "target": "NODE_DOC:Origen",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Basilides",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Basilides",
+        "target": "NODE_DOC:Basilides",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Exegesis_on_the_Soul",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Exegesis_on_the_Soul",
+        "target": "NODE_DOC:Exegesis_on_the_Soul",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Exegesis_on_the_Soul",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Exegesis_on_the_Soul",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Exegesis_on_the_Soul",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Dialogue_of_the_Savior",
+        "target": "NODE_DOC:Dialogue_of_the_Savior",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Dialogue_of_the_Savior",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Dialogue_of_the_Savior",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Excerpts_of_Theodotus",
+        "target": "NODE_DOC:Pantaenus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Excerpts_of_Theodotus",
+        "target": "NODE_DOC:Revelation",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Excerpts_of_Theodotus",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Excerpts_of_Theodotus",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Excerpts_of_Theodotus",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Excerpts_of_Theodotus",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Oxyrhynchus_1224_Gospel",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Oxyrhynchus_1224_Gospel",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Oxyrhynchus_1224_Gospel",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Oxyrhynchus_840",
+        "target": "NODE_DOC:Oxyrhynchus_840_Gospel",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Oxyrhynchus_840",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Oxyrhynchus_840",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Oxyrhynchus_840",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Hippolytus_of_Rome",
+        "target": "NODE_DOC:Romans",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Hippolytus_of_Rome",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Hippolytus_of_Rome",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Hippolytus_of_Rome",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Hippolytus_of_Rome",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Hippolytus_of_Rome",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Eugnostos_the_Blessed",
+        "target": "NODE_DOC:Eugnostos_the_Blessed",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Eugnostos_the_Blessed",
+        "target": "NODE_DOC:Pistis_Sophia",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Eugnostos_the_Blessed",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Martyrdom_of_Polycarp",
+        "target": "NODE_EVENTO:Martirio",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Martyrdom_of_Polycarp",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Martyrdom_of_Polycarp",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Martyrdom_of_Polycarp",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Martyrdom_of_Polycarp",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Theodotus",
+        "target": "NODE_DOC:Pantaenus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Theodotus",
+        "target": "NODE_DOC:Revelation",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Theodotus",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Theodotus",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Theodotus",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Theodotus",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Maximus_of_Jerusalem",
+        "target": "NODE_DOC:Methodius",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Maximus_of_Jerusalem",
+        "target": "NODE_DOC:Maximus_of_Jerusalem",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Maximus_of_Jerusalem",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Maximus_of_Jerusalem",
+        "target": "NODE_DOC:Origen",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Maximus_of_Jerusalem",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Quadratus",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Quadratus",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Revelation",
+        "target": "NODE_DOC:Revelation",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Revelation",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Revelation",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Heracleon",
+        "target": "NODE_DOC:Romans",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Heracleon",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Heracleon",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Heracleon",
+        "target": "NODE_DOC:Origen",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Heracleon",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Heracleon",
+        "target": "NODE_DOC:Heracleon",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Heracleon",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Mary",
+        "target": "NODE_DOC:Gospel_of_Mary",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Mary",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Pliny_the_Younger",
+        "target": "NODE_DOC:Pliny_the_Younger",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Pliny_the_Younger",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Pliny_the_Younger",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Valentinian_Exposition",
+        "target": "NODE_DOC:Valentinian_Exposition",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Valentinian_Exposition",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Valentinian_Exposition",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Polycarp_to_the_Philippians",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Polycarp_to_the_Philippians",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Polycarp_to_the_Philippians",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Polycarp_to_the_Philippians",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Diatessaron",
+        "target": "NODE_PESSOA:Poncio_Pilatos",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Diatessaron",
+        "target": "NODE_DOC:Diatessaron",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Diatessaron",
+        "target": "NODE_DOC:Romans",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Diatessaron",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Diatessaron",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Diatessaron",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Diatessaron",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Diatessaron",
+        "target": "NODE_PESSOA:Imperador_Tiberio",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Diatessaron",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Diatessaron",
+        "target": "NODE_PESSOA:Joao_Batista",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Diatessaron",
+        "target": "NODE_PESSOA:Maria_Madalena",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Diatessaron",
+        "target": "NODE_PESSOA:Judas_Iscariotes",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Marsanes",
+        "target": "NODE_DOC:Marsanes",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Marsanes",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Passion_of_the_Scillitan_Martyrs",
+        "target": "NODE_EVENTO:Martirio",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Passion_of_the_Scillitan_Martyrs",
+        "target": "NODE_DOC:Romans",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Passion_of_the_Scillitan_Martyrs",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Passion_of_the_Scillitan_Martyrs",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Passion_of_the_Scillitan_Martyrs",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Ophite_Diagrams",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Ophite_Diagrams",
+        "target": "NODE_DOC:Ophite_Diagrams",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Ophite_Diagrams",
+        "target": "NODE_DOC:Celsus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Ophite_Diagrams",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Holy_Book_of_the_Great_Invisible_Spirit",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Holy_Book_of_the_Great_Invisible_Spirit",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Holy_Book_of_the_Great_Invisible_Spirit",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Holy_Book_of_the_Great_Invisible_Spirit",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Holy_Book_of_the_Great_Invisible_Spirit",
+        "target": "NODE_DOC:Holy_Book_of_the_Great_Invisible_Spirit",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Melito_of_Sardis",
+        "target": "NODE_PESSOA:Poncio_Pilatos",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Melito_of_Sardis",
+        "target": "NODE_DOC:Marcus_Aurelius",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Melito_of_Sardis",
+        "target": "NODE_EVENTO:Martirio",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Melito_of_Sardis",
+        "target": "NODE_DOC:Ephesians",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Melito_of_Sardis",
+        "target": "NODE_DOC:Claudius_Apollinaris",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Melito_of_Sardis",
+        "target": "NODE_PESSOA:Imperador_Nero",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Melito_of_Sardis",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Melito_of_Sardis",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Melito_of_Sardis",
+        "target": "NODE_DOC:Clement_of_Alexandria",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Melito_of_Sardis",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Melito_of_Sardis",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Melito_of_Sardis",
+        "target": "NODE_DOC:Origen",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Melito_of_Sardis",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Melito_of_Sardis",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:2_Thessalonians",
+        "target": "NODE_DOC:2_Thessalonians",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:2_Thessalonians",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:2_Thessalonians",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:2_Thessalonians",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Peter",
+        "target": "NODE_PESSOA:Poncio_Pilatos",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Peter",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Peter",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Peter",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Peter",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Peter",
+        "target": "NODE_PESSOA:Maria_Madalena",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:2_Peter",
+        "target": "NODE_DOC:2_Peter",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:2_Peter",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:2_Peter",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:2_Peter",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Luke",
+        "target": "NODE_PESSOA:Poncio_Pilatos",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Luke",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Luke",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Luke",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Luke",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Luke",
+        "target": "NODE_PESSOA:Imperador_Tiberio",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Luke",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Luke",
+        "target": "NODE_PESSOA:Joao_Batista",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Luke",
+        "target": "NODE_PESSOA:Judas_Iscariotes",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Second_Discourse_of_Great_Seth",
+        "target": "NODE_PESSOA:Joao_Batista",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Second_Discourse_of_Great_Seth",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Second_Discourse_of_Great_Seth",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Second_Discourse_of_Great_Seth",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:On_the_Origin_of_the_World",
+        "target": "NODE_DOC:On_the_Origin_of_the_World",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:On_the_Origin_of_the_World",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:On_the_Origin_of_the_World",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:On_the_Origin_of_the_World",
+        "target": "NODE_DOC:Pistis_Sophia",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:On_the_Origin_of_the_World",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Dionysius_of_Corinth",
+        "target": "NODE_EVENTO:Martirio",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Dionysius_of_Corinth",
+        "target": "NODE_DOC:Romans",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Dionysius_of_Corinth",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Dionysius_of_Corinth",
+        "target": "NODE_DOC:Marcion",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Dionysius_of_Corinth",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Dionysius_of_Corinth",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Valentinus",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Valentinus",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Valentinus",
+        "target": "NODE_DOC:Valentinus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Philemon",
+        "target": "NODE_DOC:Philemon",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Philemon",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Philemon",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Philemon",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Epiphanes",
+        "target": "NODE_DOC:Clement_of_Alexandria",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Epiphanes",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Epistle_of_Jude",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Epistle_of_Jude",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Victor_I",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Victor_I",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Victor_I",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Victor_I",
+        "target": "NODE_DOC:Victor_I",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Aristides",
+        "target": "NODE_DOC:Titus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Aristides",
+        "target": "NODE_DOC:Justin_Martyr",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Aristides",
+        "target": "NODE_DOC:Apology_of_Aristides",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Aristides",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Second_Clement",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Second_Clement",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Second_Clement",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Second_Clement",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Book_of_Thomas_the_Contender",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Book_of_Thomas_the_Contender",
+        "target": "NODE_DOC:Book_of_Thomas_the_Contender",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Book_of_Thomas_the_Contender",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Book_of_Thomas_the_Contender",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Gospel_of_Thomas",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Apocalypse_of_Peter",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Apocalypse_of_Peter",
+        "target": "NODE_DOC:Methodius",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Apocalypse_of_Peter",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Apocalypse_of_Peter",
+        "target": "NODE_DOC:Clement_of_Alexandria",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Apocalypse_of_Peter",
+        "target": "NODE_DOC:Shepherd_of_Hermas",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Apocalypse_of_Peter",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Apocalypse_of_Peter",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Apocalypse_of_Peter",
+        "target": "NODE_DOC:Origen",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Apocalypse_of_Peter",
+        "target": "NODE_DOC:Apocalypse_of_Peter",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Apocalypse_of_Peter",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Apocalypse_of_Peter",
+        "target": "NODE_DOC:Apocalypse_of_Paul",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Apocalypse_of_Peter",
+        "target": "NODE_DOC:Acts_of_Thomas",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Apocalypse_of_Peter",
+        "target": "NODE_DOC:Acts_of_Paul",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Apocalypse_of_Peter",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Apocalypse_of_Peter",
+        "target": "NODE_DOC:Gospel_of_Peter",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Apocalypse_of_Peter",
+        "target": "NODE_DOC:Muratorian_Canon",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Book_of_Hebrews",
+        "target": "NODE_DOC:Melchizedek",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Book_of_Hebrews",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Book_of_Hebrews",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Concept_of_Our_Great_Power",
+        "target": "NODE_DOC:Concept_of_Our_Great_Power",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Concept_of_Our_Great_Power",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Concept_of_Our_Great_Power",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Claudius_Apollinaris",
+        "target": "NODE_DOC:Claudius_Apollinaris",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Claudius_Apollinaris",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Claudius_Apollinaris",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Claudius_Apollinaris",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Claudius_Apollinaris",
+        "target": "NODE_DOC:Rhodon",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:1_John",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:1_John",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Thunder,_Perfect_Mind",
+        "target": "NODE_DOC:Thunder_Perfect_Mind",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Thunder,_Perfect_Mind",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Celsus",
+        "target": "NODE_DOC:Romans",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Celsus",
+        "target": "NODE_DOC:Celsus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Celsus",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Celsus",
+        "target": "NODE_DOC:Marcion",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Celsus",
+        "target": "NODE_EVENTO:Batismo",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Celsus",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Celsus",
+        "target": "NODE_DOC:Origen",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Celsus",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Celsus",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:2__Timothy",
+        "target": "NODE_DOC:2_Timothy",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:2__Timothy",
+        "target": "NODE_PESSOA:Paulo_de_Tarso",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:2__Timothy",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:2__Timothy",
+        "target": "NODE_EVENTO:Ressurreicao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:2__Timothy",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:2__Timothy",
+        "target": "NODE_DOC:Titus",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Peter_and_the_Twelve",
+        "target": "NODE_DOC:Acts_of_Peter_and_the_Twelve",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Peter_and_the_Twelve",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Acts_of_Peter_and_the_Twelve",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Interpretation_of_Knowledge",
+        "target": "NODE_PESSOA:Simao_Pedro",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Interpretation_of_Knowledge",
+        "target": "NODE_DOC:Interpretation_of_Knowledge",
+        "relation": "CITA"
+    },
+    {
+        "source": "NODE_DOC:Interpretation_of_Knowledge",
+        "target": "NODE_EVENTO:Crucificacao",
+        "relation": "MENCIONA"
+    },
+    {
+        "source": "NODE_DOC:Interpretation_of_Knowledge",
+        "target": "NODE_PESSOA:Jesus_de_Nazare",
+        "relation": "MENCIONA"
+    }
+]

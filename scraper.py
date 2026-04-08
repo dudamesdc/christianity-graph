@@ -52,7 +52,7 @@ def texts_processing():
     }   
     base_url = os.getenv("BASE_URL")
     
-    # 1. Read the JSON generated in the previous step
+
     try:
         with open('catalog.json', 'r', encoding='utf-8') as f:
             catalog = json.load(f)
@@ -60,14 +60,13 @@ def texts_processing():
         print("Catalog.json file not found. Run the first script before.")
         return
 
-    # 2. Iterate over each URL in the catalog
+
     for item in catalog:
         title = item['title']
         url = item['url']
         
-        # Create the data/<title> directory
         folder_path = os.path.join("data", title)
-        os.makedirs(folder_path, exist_ok=True) # exist_ok=True prevents error if folder already exists
+        os.makedirs(folder_path, exist_ok=True) 
         if os.path.exists(folder_path):
             print(f"  -> The text for {title} has already been downloaded. Skipping.")
             continue
